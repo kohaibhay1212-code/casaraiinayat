@@ -1,0 +1,10 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Student reads/writes are handled by authenticated server routes using Firebase Admin.
+    // Never expose student addresses, phone numbers, attendance, or credentials to client queries.
+    match /students/{studentId} {
+      allow read, write: if false;
+    }
+  }
+}

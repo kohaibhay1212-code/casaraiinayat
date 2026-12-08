@@ -1,0 +1,9 @@
+# Firebase App Hosting configuration for the dynamic Next.js app.
+# Set ADMIN_EMAILS in the App Hosting backend's Runtime environment before enabling admin actions.
+# Admin SDK uses Application Default Credentials in App Hosting; do not upload a service-account key.
+runConfig:
+  cpu: 1
+  memoryMiB: 1024
+  maxInstances: 3
+  minInstances: 0
+  concurrency: 80
